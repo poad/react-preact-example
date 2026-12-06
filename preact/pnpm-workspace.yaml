@@ -27,11 +27,14 @@ minimumReleaseAgeExclude:
   - '@pnpm/exe.netbsd-x64@12.26.0'
   - '@pnpm/exe.win32-arm64@12.26.0'
   - '@pnpm/exe.win32-x64@12.26.0'
+  - preact@11.3.0
+  - minimatch@11.0.10
 
 overrides:
   chokidar: '>=5'
   esbuild@<=0.24.2: ^0.25.0
   glob@>=9.0.0 <=14.0.1: ^14.0.2
+  minimatch@>=11.0.6 <=11.0.9: ^11.0.10
   minimatch@>=7.0.0 <11.0.1: ^9.0.9
   semver: '>=7'
 
